@@ -97,6 +97,6 @@ $$S_{final} = \alpha \cdot S_{NLP} + \beta \cdot S_{RAG}, \text{otherwise}$$
 > **💡 深入了解系統分析與設計**
 > 欲深入了解本系統的多模態處理流程、實際操作選單介面、系統循序圖 (Sequence Diagram)，請參閱下方之完整系統文件。
 
-[📄 點擊查看：黃俊洋_真識監詐_AI語意防詐與家庭協防系統.pdf](https://drive.google.com/file/d/12gQqNaILdhfq-i1IFrR_gvoIbEsgndyZ/view?usp=sharing) 
-[📄 點擊查看：黃俊洋_真識監詐_AI語意防詐與家庭協防系統 - 簡報.pdf](https://drive.google.com/file/d/1Zpoi1csFL-udChO03hkUDjjrT94SWXKA/view?usp=sharing)
+[📄 點擊查看：黃俊洋_真識監詐_AI語意防詐與家庭協防系統.pdf](https://drive.google.com/file/d/12gQqNaILdhfq-i1IFrR_gvoIbEsgndyZ/view?usp=sharing)   
+[📄 點擊查看：黃俊洋_真識監詐_AI語意防詐與家庭協防系統 - 簡報.pdf](https://drive.google.com/file/d/1Zpoi1csFL-udChO03hkUDjjrT94SWXKA/view?usp=sharing)  
 [📄 點擊查看：黃俊洋_真識監詐_AI語意防詐與家庭協防系統 - 海報.pdf](https://drive.google.com/file/d/1CzHBri872sVnU59mUXVLdAaQAvsZOFQy/view?usp=sharing)
